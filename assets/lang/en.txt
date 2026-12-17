@@ -1,0 +1,788 @@
+# Software Center - English. Format: Vietnamese<TAB>English (\n = new line)
+Không	No
+Kết quả	Result
+Đóng	Close
+Dừng tác vụ	Stop task
+Sao chép	Copy
+Mở file log	Open log file
+Thư mục kết quả	Output folder
+Xác nhận	Confirm
+Chọn...	Browse...
+Tác vụ chạy ngầm, bạn có thể tiếp tục dùng ứng dụng. Xong sẽ có thông báo.	The task runs in the background, you can keep using the app. You will be notified when it finishes.
+Hủy	Cancel
+Chạy	Run
+Gõ để lọc	Type to filter
+Kiểm kê máy	Computer inventory
+Mở vị trí file	Show file in folder
+Thu gọn / mở rộng	Collapse / expand
+Tiếng Việt	Vietnamese
+Tìm trong TẤT CẢ công cụ (Ctrl+F)	Search ALL tools (Ctrl+F)
+Làm mới	Refresh
+Xuất báo cáo	Export report
+Đang thu thập thông tin máy...	Collecting computer information...
+CÀI ĐẶT	INSTALL
+Cập nhật tất cả phần mềm	Update all software
+Bỏ chọn	Clear selection
+Lọc theo tên hoặc ID winget	Filter by name or winget ID
+Quét và làm sạch	Scan and clean
+Bảo vệ và công cụ	Protection and tools
+Quét	Scan
+Chọn thư mục...	Choose folder...
+Thư mục cần quét (gồm cả thư mục con)	Folder to scan (including subfolders)
+Quét nhanh:	Quick scan:
+Tài liệu người dùng	User documents
+Thư mục tự chạy Office	Office startup folders
+Toàn bộ ổ đĩa	All drives
+File đã quét	Files scanned
+Nguy cơ cao	High risk
+Trung bình	Medium
+Có macro, ít rủi ro	Macro, low risk
+Chọn mức Cao + Trung bình	Select High + Medium
+Làm sạch (cách ly bản gốc)	Clean (quarantine original)
+Tạo bản sạch, giữ bản gốc	Create clean copy, keep original
+Cách ly	Quarantine
+Mở vị trí	Open location
+Xuất báo cáo HTML/CSV	Export HTML/CSV report
+Mức độ	Risk
+Điểm	Score
+Tên file	File name
+Lý do	Reasons
+Trạng thái	Status
+Thư mục	Folder
+Chưa có kết quả. Chọn thư mục rồi bấm Quét.	No results yet. Choose a folder and press Scan.
+Bật Auto Guard	Turn on Auto Guard
+Tắt Auto Guard	Turn off Auto Guard
+Chạy ngầm mỗi 5 phút và khi đăng nhập (quyền SYSTEM): tự cách ly file macro nguy hiểm trong XLSTART, STARTUP, AddIns, Templates của mọi người dùng và báo cho người đang dùng máy.	Runs in the background every 5 minutes and at sign-in (as SYSTEM): automatically quarantines dangerous macro files in XLSTART, STARTUP, AddIns and Templates of every user and notifies the signed-in user.
+Xóa mục đã xong	Clear finished
+Thư mục log	Log folder
+Đăng nhập quản trị	Administrator sign-in
+Cấu hình kiểm kê và xuất file cho người dùng	Configure inventory and export files for users
+Tên đăng nhập	User name
+Mật khẩu	Password
+Đăng nhập	Sign in
+Đổi mật khẩu ngay	Change password now
+Bạn đang dùng mật khẩu mặc định admin/admin. Hãy đổi mật khẩu để người khác không vào được trang Quản trị.	You are using the default password admin/admin. Change it so that nobody else can open the Admin page.
+1. Nơi lưu cấu hình và kết quả	1. Where configuration and results are stored
+Chọn IP của máy Admin rồi bấm 'Chia sẻ từ máy này': cấu hình được lưu trên máy Admin (\\IP\SoftwareCenter$). Máy khác mở Software Center/Kiểm kê máy sẽ tự lấy cấu hình mới nhất từ đây, không cần đăng nhập Admin.	Choose the Admin computer's IP and press 'Share from this computer': the configuration is stored on the Admin computer (\\IP\SoftwareCenter$). Other computers running Software Center/Computer inventory fetch the latest configuration from here automatically, without an Admin sign-in.
+Chia sẻ từ máy này	Share from this computer
+IP máy Admin:	Admin computer IP:
+Máy chủ cấu hình (đường dẫn chia sẻ)	Configuration server (share path)
+Thư mục lưu kết quả kiểm kê (\\server\share hoặc thư mục trên máy)	Inventory result folder (\\server\share or a local folder)
+Kiểm tra	Test
+Chọn từ ứng dụng trên máy này	Pick from apps on this computer
+2. Ứng dụng, web, app bắt buộc	2. Required applications, websites and apps
+Máy nào thiếu một trong các mục dưới đây sẽ nhận cảnh báo khi chạy Kiểm kê máy.	Computers missing any of the items below get a warning when they run Computer inventory.
++ Thêm	+ Add
+Tên hiển thị	Display name
+Từ khóa / URL / đường dẫn / tên tiến trình (nhiều giá trị cách nhau dấu phẩy)	Keyword / URL / path / process name (separate several values with commas)
+Chưa có mục nào.	No items yet.
+3. Tùy chọn và phát hành	3. Options and distribution
+Chỉ xuất file khi máy đã cài ĐỦ các mục trên (thiếu thì cảnh báo người dùng)	Only export when ALL items above are installed (warn the user otherwise)
+Ghi đè file cũ cùng tên máy (bỏ chọn: tạo TENMAY(1).csv, (2)...)	Overwrite the old file with the same computer name (unchecked: create NAME(1).csv, (2)...)
+Nếu không vào được thư mục chung, lưu tạm ra Desktop\KiemKe của người dùng	If the shared folder is unreachable, save to the user's Desktop\KiemKe instead
+Lưu cấu hình	Save configuration
+Xuất SoftwareCenter.exe (đã gắn máy Admin)	Export SoftwareCenter.exe (linked to Admin computer)
+Xuất file Kiểm kê riêng (.exe)	Export standalone inventory file (.exe)
+Kiểm kê máy này	Inventory this computer
+Gộp tất cả CSV	Merge all CSV files
+Mở thư mục kết quả	Open result folder
+Đăng xuất	Sign out
+4. Tài khoản quản trị	4. Administrator account
+Mật khẩu hiện tại	Current password
+Mật khẩu mới	New password
+Nhập lại mật khẩu mới	Confirm new password
+Đổi mật khẩu	Change password
+Hoạt động	Activity
+Văn phòng	Office
+Trình duyệt	Browsers
+Giao tiếp	Communication
+Đồ họa, đa phương tiện	Graphics and media
+Tiện ích	Utilities
+Thư viện	Runtimes
+Mạng, điều khiển từ xa	Network and remote control
+Bảo mật	Security
+Phần cứng, driver	Hardware and drivers
+Doanh nghiệp	Business
+Mặc định (luôn cài)	Default (always installed)
+Mạng sẽ ngắt tạm thời. Không chạy khi đang điều khiển máy từ xa.	The network will drop briefly. Do not run while controlling this computer remotely.
+Đổi DNS của card mạng đang dùng. Máy công ty/domain dùng DNS nội bộ có thể không vào được tài nguyên nội bộ.	Changes the DNS of the active network adapter. Company/domain computers using internal DNS may lose access to internal resources.
+Taskbar và cửa sổ thư mục sẽ tắt rồi hiện lại.	The taskbar and folder windows will close and reappear.
+Word/Excel/Outlook... đang mở sẽ bị đóng. Hãy lưu file trước.	Open Word/Excel/Outlook... will be closed. Save your files first.
+Mạng	Network
+Kiểm tra và sửa lỗi kết nối	Check and fix connection problems
+Tự sửa lỗi Internet	Auto-fix Internet
+Xóa DNS, cấp lại IP, reset Winsock	Flush DNS, renew IP, reset Winsock
+Mạng sẽ ngắt tạm thời. Không chạy khi đang điều khiển máy từ xa. IP tĩnh/cấu hình mạng có thể bị đặt lại.	The network will drop briefly. Do not run while controlling this computer remotely. Static IP/network settings may be reset.
+Kiểm tra kết nối tới IP/website	Test connectivity to an IP/website
+IP hoặc website	IP or website
+Trace đường truyền	Trace route
+Tra cứu DNS	DNS lookup
+Tên miền	Domain name
+Kiểm tra cổng	Port check
+Máy:cổng có mở không	Is host:port open
+Máy:cổng	Host:port
+Kiểm tra thư mục chung	Shared folder check
+Truy cập, quyền ghi \\server\share	Access and write permission on \\server\share
+Đường dẫn thư mục	Folder path
+Kiểm tra tốc độ mạng	Network speed test
+Ping, tải xuống, tải lên (Cloudflare)	Ping, download, upload (Cloudflare)
+Quét thiết bị trong mạng LAN	Scan LAN devices
+IP, MAC, tên máy cùng lớp mạng	IP, MAC, host name in the same subnet
+Thông tin mạng	Network information
+Tóm tắt kết nối	Connection summary
+Kết nối đang mở	Open connections
+Ứng dụng nào đang dùng mạng	Which apps are using the network
+Thư mục chia sẻ, ổ mạng	Shares and network drives
+Share trên máy và ổ mạng đã kết nối	Shares on this computer and connected network drives
+Wi-Fi đã lưu + mật khẩu	Saved Wi-Fi + passwords
+Xem lại mật khẩu Wi-Fi	Show saved Wi-Fi passwords
+Báo cáo Wi-Fi	Wi-Fi report
+wlan report (rớt mạng, tín hiệu)	wlan report (drops, signal)
+Làm mới IP	Renew IP
+Xóa cache DNS	Flush DNS cache
+DNS tự động	Automatic DNS
+Trả DNS về DHCP	Return DNS to DHCP
+Khởi động lại card mạng	Restart network adapter
+Tắt/bật card vật lý	Disable/enable physical adapters
+Tắt proxy	Disable proxy
+Khi trình duyệt báo lỗi proxy	When the browser reports a proxy error
+Xóa cả cấu hình PAC proxy của công ty (nếu có). Giá trị cũ sẽ được ghi lại trong log.	Also removes the company PAC proxy setting (if any). The old values are written to the log.
+Sửa file hosts	Edit hosts file
+Mở hosts bằng Notepad (quyền Admin)	Open hosts in Notepad (as Admin)
+netsh, cần khởi động lại	netsh, restart required
+Cấu hình mạng sẽ bị đặt lại.	Network configuration will be reset.
+Dọn dẹp, tăng tốc	Cleanup and speed-up
+Giải phóng dung lượng, giúp máy nhẹ hơn	Free up space and make the computer lighter
+Dọn tất cả	Clean everything
+Temp, Prefetch, Thùng rác	Temp, Prefetch, Recycle Bin
+File trong Thùng rác sẽ bị xóa vĩnh viễn.	Files in the Recycle Bin will be permanently deleted.
+Báo cáo dung lượng	Disk usage report
+Ổ đĩa và thư mục chiếm nhiều chỗ	Drives and the biggest folders
+Temp hệ thống	System temp
+Temp người dùng	User temp
+Xóa cache Prefetch	Clear Prefetch cache
+Kiểm tra Prefetch	Check Prefetch
+Số file, dung lượng	File count, size
+Thùng rác	Recycle Bin
+Dọn sạch Recycle Bin	Empty the Recycle Bin
+Cache trình duyệt	Browser cache
+Chrome, Edge, Cốc Cốc, Firefox	Chrome, Edge, Coc Coc, Firefox
+Không xóa mật khẩu, lịch sử, bookmark. Nên đóng trình duyệt trước.	Passwords, history and bookmarks are kept. Close the browsers first.
+Teams chậm, không tải tin nhắn	Teams slow or not loading messages
+Teams sẽ bị đóng và có thể phải đăng nhập lại.	Teams will be closed and may ask you to sign in again.
+Dọn sâu	Deep clean
+Log cũ, báo lỗi, thumbnail, Delivery Optimization	Old logs, error reports, thumbnails, Delivery Optimization
+Dọn WinSxS	Clean WinSxS
+Bản cập nhật cũ (5-15 phút)	Old updates (5-15 minutes)
+Tăng tốc toàn bộ	Full speed-up
+Hiệu năng cao, dọn dẹp, tối ưu C:	High performance, cleanup, optimize C:
+Sẽ xóa file tạm, Thùng rác và đổi chế độ nguồn.	Deletes temp files and the Recycle Bin and changes the power plan.
+Chế độ nguồn hiệu năng cao	High performance power plan
+Tối ưu ổ đĩa	Optimize drive
+TRIM SSD / chống phân mảnh HDD	TRIM SSD / defragment HDD
+Ổ đĩa	Drive
+Trạng thái Hibernate	Hibernate status
+Đang bật hay tắt	On or off
+Bật Hibernate	Enable Hibernate
+Tắt Hibernate	Disable Hibernate
+Giải phóng hiberfil.sys	Free hiberfil.sys
+Máy sẽ không ngủ đông được và Fast Startup cũng bị tắt.	The computer can no longer hibernate and Fast Startup is turned off too.
+Ứng dụng khởi động	Startup apps
+Khởi động lại Explorer	Restart Explorer
+Khi taskbar bị treo	When the taskbar freezes
+Sửa chữa	Repair
+Sửa Windows, máy in, âm thanh, camera	Repair Windows, printers, audio, camera
+Sửa đầy đủ	Full repair
+DISM + SFC + chkdsk scan (20-40 phút)	DISM + SFC + chkdsk scan (20-40 minutes)
+Sửa file hệ thống	Repair system files
+Sửa image Windows	Repair Windows image
+Sửa lỗi ổ đĩa	Fix disk errors
+Ổ đang dùng (C:) sẽ được sửa ở lần khởi động lại tới.	The system drive (C:) will be repaired at the next restart.
+Sửa máy in	Fix printer
+Xóa lệnh in bị kẹt, khởi động lại Spooler	Clear stuck print jobs, restart the Spooler
+Các lệnh in đang chờ sẽ bị xóa.	Pending print jobs will be deleted.
+Máy in và lệnh in	Printers and print jobs
+Danh sách máy in, driver, lệnh đang chờ	Printers, drivers, pending jobs
+Trang máy in của Windows	Windows printers page
+Sửa Windows Update	Fix Windows Update
+Đặt lại thành phần Update	Reset Update components
+Sửa Microsoft Store	Fix Microsoft Store
+Đăng ký lại, xóa cache Store	Re-register, clear Store cache
+Sửa Start Menu / Search	Fix Start menu / Search
+Start không mở, ô tìm kiếm lỗi	Start won't open, search box broken
+Sửa icon hiển thị sai	Fix wrong icons
+Làm mới cache icon/thumbnail	Rebuild icon/thumbnail cache
+Sửa âm thanh	Fix audio
+Sửa camera	Fix camera
+Ứng dụng Camera sẽ được reset.	The Camera app will be reset.
+Âm thanh + camera	Audio + camera
+Sửa cả hai	Fix both
+Sửa Remote Desktop	Fix Remote Desktop
+Registry, firewall, dịch vụ	Registry, firewall, services
+Ghi đè registry TermService, BẬT Remote Desktop và chạy SFC (lâu).	Overwrites the TermService registry, TURNS ON Remote Desktop and runs SFC (slow).
+Sửa, cập nhật, đăng nhập lại Office và Outlook	Repair, update and re-sign-in Office and Outlook
+Sửa Office nhanh	Quick Office repair
+Quick Repair, không cần mạng	Quick Repair, no Internet needed
+Sửa Office online	Online Office repair
+Online Repair, cài lại sạch (cần mạng)	Online Repair, clean reinstall (Internet needed)
+Word/Excel/Outlook... đang mở sẽ bị đóng. Hãy lưu file trước. Office sẽ được tải lại toàn bộ (10-30 phút).	Open Word/Excel/Outlook... will be closed. Save your files first. Office will be fully downloaded again (10-30 minutes).
+Cập nhật Office	Update Office
+Click-to-Run cập nhật bản mới nhất	Click-to-Run update to the latest build
+Thông tin Office	Office information
+Phiên bản và bản quyền	Version and license
+Đăng xuất tài khoản Office	Sign out of Office
+Xóa tài khoản/license đang lưu (đổi tài khoản)	Remove saved accounts/licenses (switch account)
+Word/Excel/Outlook... đang mở sẽ bị đóng. Hãy lưu file trước. Lần mở sau phải đăng nhập lại tài khoản Microsoft 365.	Open Word/Excel/Outlook... will be closed. Save your files first. You will need to sign in to Microsoft 365 again next time.
+Office lỗi đồng bộ, add-in	Office sync or add-in problems
+Word/Excel/Outlook... đang mở sẽ bị đóng. Hãy lưu file trước. Chờ OneDrive/SharePoint đồng bộ xong.	Open Word/Excel/Outlook... will be closed. Save your files first. Wait for OneDrive/SharePoint to finish syncing.
+Add-in COM đang bật (gây chậm/treo)	Enabled COM add-ins (cause slowness/hangs)
+Excel chế độ an toàn	Excel safe mode
+Mở Excel không add-in (/safe)	Open Excel without add-ins (/safe)
+Word chế độ an toàn	Word safe mode
+Mở Word không add-in (/safe)	Open Word without add-ins (/safe)
+Outlook chế độ an toàn	Outlook safe mode
+Mở Outlook không add-in (/safe)	Open Outlook without add-ins (/safe)
+Outlook: đặt lại khung thư mục	Outlook: reset folder pane
+Sửa lỗi thanh điều hướng (/resetnavpane)	Fix the navigation pane (/resetnavpane)
+Outlook đang mở sẽ bị đóng.	Outlook will be closed if open.
+Quản lý profile Outlook	Manage Outlook profiles
+Mail - Microsoft Outlook (tạo/xóa profile)	Mail - Microsoft Outlook (create/delete profiles)
+Sửa file Outlook	Repair Outlook data file
+Mở ScanPST sửa file .pst/.ost	Open ScanPST to repair .pst/.ost
+Tắt popup Research	Disable Research pop-up
+Gỡ Microsoft Office	Uninstall Microsoft Office
+Gỡ sạch Office	Remove Office completely
+Xóa Office, cấu hình và profile Outlook. File tài liệu KHÔNG bị xóa.	Removes Office, its settings and Outlook profiles. Documents are NOT deleted.
+Virus, tường lửa, USB, đăng nhập, chương trình tự chạy	Viruses, firewall, USB, sign-ins, startup programs
+Tổng quan bảo mật	Security overview
+Defender, tường lửa, UAC, SMBv1, TPM, BitLocker	Defender, firewall, UAC, SMBv1, TPM, BitLocker
+Quét virus nhanh	Quick virus scan
+Quét virus toàn bộ	Full virus scan
+Defender Full Scan (1-3 giờ)	Defender Full Scan (1-3 hours)
+Máy sẽ chậm hơn trong lúc quét.	The computer will be slower while scanning.
+Cập nhật mẫu virus	Update virus definitions
+Mối đe dọa đã phát hiện	Detected threats
+Lịch sử phát hiện của Defender	Defender detection history
+Bật tường lửa	Turn on firewall
+Chặn USB lưu trữ	Block USB storage
+Không nhận USB/ổ cứng di động	Block USB flash drives/external disks
+Người dùng sẽ không chép dữ liệu qua USB được. Chuột/bàn phím USB vẫn dùng bình thường.	Users will not be able to copy data via USB. USB mice/keyboards keep working.
+Cho phép USB lưu trữ	Allow USB storage
+Bỏ chặn USB	Unblock USB
+Tắt SMBv1	Disable SMBv1
+Giao thức cũ, bị WannaCry khai thác	Old protocol exploited by WannaCry
+Máy in/NAS rất cũ chỉ hỗ trợ SMBv1 sẽ không truy cập được.	Very old printers/NAS that only support SMBv1 will become unreachable.
+Đăng nhập thất bại	Failed sign-ins
+Ai đang dò mật khẩu (7 ngày)	Who is guessing passwords (7 days)
+Chương trình tự chạy	Startup programs
+Run, Startup, Scheduled Task lạ	Run keys, Startup, unusual Scheduled Tasks
+Lịch sử USB	USB history
+Thiết bị USB lưu trữ đã từng cắm	USB storage devices ever connected
+Trạng thái BitLocker	BitLocker status
+Đang mã hóa / giải mã bao nhiêu %	Encryption / decryption progress %
+Mở trung tâm bảo mật	Open Windows Security
+Sao lưu, chuyển máy	Backup and migration
+Sao lưu dữ liệu, Wi-Fi, driver, phần mềm khi đổi máy/cài lại Win	Back up data, Wi-Fi, drivers and software when replacing a PC or reinstalling Windows
+Sao lưu dữ liệu người dùng	Back up user data
+Desktop, Documents, ảnh, bookmark, chữ ký Outlook	Desktop, Documents, pictures, bookmarks, Outlook signatures
+Thư mục lưu bản sao lưu (ổ ngoài, ổ mạng...)	Backup destination folder (external drive, network share...)
+Khôi phục dữ liệu người dùng	Restore user data
+Chép bản sao lưu về hồ sơ người dùng	Copy a backup back into the user profile
+Thư mục bản sao lưu (Backup_...)	Backup folder (Backup_...)
+File trùng tên trong hồ sơ người dùng sẽ bị ghi đè.	Files with the same name in the user profile will be overwritten.
+Xuất Wi-Fi	Export Wi-Fi
+Kèm mật khẩu, để nhập sang máy khác	Including passwords, to import on another computer
+Nhập Wi-Fi	Import Wi-Fi
+Từ thư mục đã xuất	From an exported folder
+Thư mục chứa file Wi-Fi (.xml)	Folder with Wi-Fi files (.xml)
+Sao lưu driver	Back up drivers
+Xuất toàn bộ driver đang dùng	Export all installed drivers
+Xuất danh sách phần mềm	Export software list
+Nhập danh sách phần mềm	Import software list
+Cài lại phần mềm từ file .json	Reinstall software from a .json file
+Đường dẫn file .json	.json file path
+Sao lưu máy in	Back up printers
+Driver, cổng, hàng đợi (PrintBrm)	Drivers, ports, queues (PrintBrm)
+Tạo điểm khôi phục	Create restore point
+Nên làm trước khi sửa lớn	Recommended before big changes
+Phần cứng, thông tin	Hardware and info
+Phần cứng, pin, ổ đĩa, bản quyền và kiểm kê	Hardware, battery, disks, licenses and inventory
+Kiểm tra ứng dụng bắt buộc, xuất CSV cho Admin	Check required apps, export CSV for the Admin
+Báo cáo pin	Battery report
+Độ chai pin	Battery wear
+Dung lượng còn lại so với thiết kế	Remaining capacity vs. design
+Sức khỏe ổ đĩa	Disk health
+Quét lỗi ổ đĩa	Scan disk for errors
+Chỉ đọc	Read-only
+Đo tốc độ ổ đĩa	Disk speed test
+Đọc/ghi tuần tự và ngẫu nhiên (winsat)	Sequential and random read/write (winsat)
+Chi tiết RAM	RAM details
+Từng thanh RAM, khe trống, tối đa hỗ trợ	Each module, free slots, maximum supported
+Màn hình	Monitors
+Hãng, model, serial, độ phân giải	Maker, model, serial, resolution
+Phân tích điện năng	Power efficiency analysis
+powercfg /energy (60 giây)	powercfg /energy (60 seconds)
+Kiểm tra RAM	Memory test
+Công cụ sẽ hỏi khởi động lại máy để kiểm tra RAM.	The tool will ask to restart the computer to test the memory.
+Xuất ra Desktop\SoftwareCenter	Saved to Desktop\SoftwareCenter
+Driver lỗi	Faulty drivers
+Thiết bị đang báo lỗi	Devices reporting errors
+Phần mềm đã cài	Installed software
+Xem và xuất CSV	View and export CSV
+Lịch sử treo / màn hình xanh	Crash / blue screen history
+Tắt máy đột ngột 30 ngày qua	Unexpected shutdowns in the last 30 days
+Key và trạng thái bản quyền	Product key and license status
+Windows, tài khoản	Windows and accounts
+Thiết lập hệ thống, cập nhật và tài khoản	System settings, updates and accounts
+Cấu hình máy mới	New computer setup
+Thay đổi lớn: tắt IPv6, đặt PAC proxy, hạ LmCompatibilityLevel về 0 (giảm bảo mật), gỡ OneDrive và nhiều app, tắt sleep, làm mới IP. Chỉ dùng cho máy công ty cần cấu hình này.	Major changes: disables IPv6, sets a PAC proxy, lowers LmCompatibilityLevel to 0 (less secure), removes OneDrive and many apps, disables sleep, renews IP. Only for company computers that need this setup.
+Cài bản cập nhật Windows	Install Windows updates
+Tìm, tải và cài Windows Update	Search, download and install Windows Update
+Có thể mất lâu và cần khởi động lại sau khi cài.	This can take a long time and may need a restart afterwards.
+Lịch sử cập nhật	Update history
+30 bản cập nhật gần nhất	Last 30 updates
+Máy có cần khởi động lại?	Restart pending?
+Cập nhật/cài đặt đang chờ	Pending updates/installs
+Lỗi hệ thống 24 giờ	System errors (24 hours)
+Event Log: lỗi nghiêm trọng gần đây	Event Log: recent critical errors
+Lịch sử ổn định của máy	Computer stability history
+Khôi phục hệ thống	System Restore
+Mở System Restore	Open System Restore
+Kích hoạt Windows	Activate Windows
+Nhập key bản quyền	Enter a product key
+Đổi tên máy	Rename computer
+Cần khởi động lại	Restart required
+Tên máy mới	New computer name
+Máy trong domain nên đổi tên qua quản trị domain.	Domain computers should be renamed through domain administration.
+Bật Remote Desktop	Enable Remote Desktop
+Bật RDP + mở firewall	Enable RDP + open firewall
+Tài khoản trên máy	Local accounts
+Danh sách user, lần đăng nhập cuối	Users and last sign-in
+Tạo tài khoản	Create account
+Tài khoản thường (không phải Admin)	Standard account (not Admin)
+Nhập: tên|mật khẩu	Enter: name|password
+Đặt lại mật khẩu tài khoản	Reset account password
+Tài khoản cục bộ trên máy	Local account on this computer
+Nhập: tên|mật khẩu mới	Enter: name|new password
+Bật Administrator	Enable Administrator
+Tài khoản built-in	Built-in account
+Tài khoản này mặc định không có mật khẩu. Hãy đặt mật khẩu ngay sau khi bật.	This account has no password by default. Set a password right after enabling it.
+Đồng bộ giờ	Sync time
+Máy join domain nên lấy giờ từ Domain Controller.	Domain-joined computers should take time from the Domain Controller.
+Múi giờ Việt Nam	Vietnam time zone
+UTC+7 (Hà Nội, Bangkok)	UTC+7 (Hanoi, Bangkok)
+Hẹn giờ khởi động lại	Scheduled restart
+Sau số phút nhập vào	After the number of minutes entered
+Số phút	Minutes
+Máy sẽ tự khởi động lại khi hết giờ, việc chưa lưu sẽ mất.	The computer restarts when the time is up; unsaved work will be lost.
+Hẹn giờ tắt máy	Scheduled shutdown
+Máy sẽ tự tắt khi hết giờ, việc chưa lưu sẽ mất.	The computer shuts down when the time is up; unsaved work will be lost.
+Hủy hẹn giờ tắt/khởi động lại	Cancel scheduled shutdown/restart
+Cập nhật Group Policy	Update Group Policy
+Tắt Fast Startup	Disable Fast Startup
+Tránh lỗi driver/USB sau khi Shut down	Avoid driver/USB issues after Shut down
+Bật Fast Startup	Enable Fast Startup
+Khởi động nhanh hơn	Faster boot
+Tắt Windows Update	Disable Windows Update
+Dừng và vô hiệu dịch vụ	Stop and disable the service
+Máy sẽ không nhận bản vá bảo mật.	The computer will not receive security patches.
+Bật Windows Update	Enable Windows Update
+Bật lại dịch vụ	Re-enable the service
+Tắt BitLocker	Disable BitLocker
+Giải mã tất cả ổ đĩa	Decrypt all drives
+TẤT CẢ ổ đĩa sẽ bị giải mã, dữ liệu không còn được bảo vệ.	ALL drives will be decrypted; data will no longer be protected.
+Tắt Mobile Hotspot	Disable Mobile Hotspot
+Vô hiệu dịch vụ icssvc	Disable the icssvc service
+Máy sẽ không phát được Hotspot.	The computer can no longer share a hotspot.
+CSV UTF-8: cài đặt	CSV UTF-8: install
+Mở CSV đúng tiếng Nhật	Open CSV with correct Japanese text
+CSV UTF-8: gỡ	CSV UTF-8: remove
+Trả về mặc định Windows	Back to Windows default
+CSV UTF-8: kiểm tra	CSV UTF-8: status
+Đang cài hay chưa	Installed or not
+Tối ưu Windows 11	Optimize Windows 11
+Gỡ app rác, tắt quảng cáo và theo dõi (dựa trên Win11Debloat)	Remove bloatware, disable ads and tracking (based on Win11Debloat)
+Mở Win11Debloat	Open Win11Debloat
+Giao diện đầy đủ: chọn tweak, gỡ app, khôi phục	Full interface: pick tweaks, remove apps, restore
+Cấu hình mặc định	Default configuration
+Gỡ app rác + tweak khuyến nghị	Remove bloatware + recommended tweaks
+Sẽ tạo điểm khôi phục, gỡ bộ app mặc định của Win11Debloat và áp dụng nhiều thiết lập riêng tư/giao diện. Nên xem trước bằng "Mở Win11Debloat".	Creates a restore point, removes Win11Debloat's default app set and applies many privacy/interface settings. Review first with "Open Win11Debloat".
+Mặc định nhẹ	Light defaults
+Chỉ tweak, không gỡ app	Tweaks only, no app removal
+Sẽ áp dụng nhiều thiết lập riêng tư/giao diện (không gỡ app).	Applies many privacy/interface settings (no apps removed).
+Cấu hình đã lưu	Saved configuration
+Chạy lại lần dùng trước	Run the last used settings again
+Chạy từ file cấu hình	Run from a config file
+Chọn file .json xuất từ Win11Debloat	Choose a .json exported from Win11Debloat
+Sẽ áp dụng toàn bộ thiết lập trong file bạn chọn.	Applies every setting in the file you choose.
+Tắt Telemetry	Disable telemetry
+Giảm thu thập dữ liệu	Reduce data collection
+Tắt Copilot	Disable Copilot
+Gỡ Copilot khỏi Windows	Remove Copilot from Windows
+Tắt Recall	Disable Recall
+Và Click to Do	And Click to Do
+Tắt Widgets	Disable Widgets
+Bảng tin trên taskbar	News feed on the taskbar
+Tắt gợi ý, quảng cáo	Disable suggestions and ads
+Start, Settings, thông báo	Start, Settings, notifications
+Tắt Bing trong Search	Disable Bing in Search
+Tìm kiếm chỉ trong máy	Search this computer only
+Menu chuột phải cũ	Classic context menu
+Kiểu Windows 10	Windows 10 style
+Hiện đuôi file	Show file extensions
+Hiện .docx, .exe...	Show .docx, .exe...
+Hiện file ẩn	Show hidden files
+Hidden files và folders	Hidden files and folders
+Taskbar căn trái	Left-aligned taskbar
+Nút Start về bên trái	Move the Start button to the left
+Chế độ tối	Dark mode
+Mở nhật ký	Open logs
+Log của Win11Debloat	Win11Debloat logs
+Mở thư mục sao lưu	Open backup folder
+Backup registry trước khi đổi	Registry backups taken before changes
+Gỡ cài đặt	Uninstall
+Hãy đọc kỹ cảnh báo trước khi chạy	Read the warnings carefully before running
+Gỡ phần mềm (chọn nhiều)	Uninstall software (multi-select)
+Tìm, tick chọn rồi gỡ một lượt	Search, tick and remove in one go
+Gỡ Microsoft Edge	Uninstall Microsoft Edge
+Chế độ ép buộc	Forced mode
+Cưỡng chế xóa Edge, có thể ảnh hưởng ứng dụng dùng WebView/Edge.	Force-removes Edge; apps using WebView/Edge may be affected.
+Gỡ Microsoft Teams	Uninstall Microsoft Teams
+Tất cả phiên bản (mới, classic, machine-wide)	All versions (new, classic, machine-wide)
+Teams sẽ bị đóng và gỡ cho mọi người dùng trên máy.	Teams will be closed and removed for every user on this computer.
+Gỡ OneDrive	Uninstall OneDrive
+Dừng đồng bộ và gỡ ứng dụng	Stop syncing and remove the app
+OneDrive ngừng đồng bộ. File đã tải về máy vẫn giữ nguyên trong thư mục OneDrive.	OneDrive stops syncing. Files already on this computer stay in the OneDrive folder.
+Gỡ app rác Windows 11	Remove Windows 11 bloatware
+Sẽ gỡ bộ app mặc định của Win11Debloat.	Removes Win11Debloat's default app set.
+Trang gỡ ứng dụng của Windows	Windows apps page
+Dọn macro tự chạy	Clean auto-run macros
+Cách ly file trong XLSTART/STARTUP, đặt lại Normal.dotm	Quarantine files in XLSTART/STARTUP, reset Normal.dotm
+Word/Excel/Outlook... đang mở sẽ bị đóng. Hãy lưu file trước. Mọi file trong XLSTART/STARTUP (kể cả PERSONAL.XLSB) sẽ được chuyển vào thư mục cách ly, khôi phục lại được.	Open Word/Excel/Outlook... will be closed. Save your files first. Every file in XLSTART/STARTUP (including PERSONAL.XLSB) is moved to quarantine and can be restored.
+Siết bảo mật macro	Harden macro security
+Tắt macro mặc định, chặn macro từ Internet	Disable macros by default, block macros from the Internet
+Macro sẽ không tự chạy, phải bấm Enable Content. Macro trong file tải từ Internet/email bị chặn hẳn.	Macros no longer run automatically; users must click Enable Content. Macros in files from the Internet/email are blocked completely.
+Bỏ chính sách macro	Remove macro policy
+Trả về mặc định của Office	Back to Office defaults
+Quét virus thư mục	Virus-scan a folder
+Defender quét thư mục tài liệu	Defender scans a document folder
+Thư mục cần quét	Folder to scan
+Khôi phục file đã cách ly	Restore quarantined files
+Chọn file để trả về chỗ cũ	Pick files to put back
+Mở thư mục cách ly	Open quarantine folder
+File đã cách ly (đuôi .quarantine)	Quarantined files (.quarantine extension)
+Nhật ký Auto Guard	Auto Guard log
+Các lần tự động cách ly	Automatic quarantine history
+Chép file dung lượng lớn nhanh, kiểm tra lỗi	Copy large files fast, with verification
+UniKey (chạy ngay)	UniKey (run now)
+Bộ gõ tiếng Việt, không cần cài	Vietnamese keyboard, no install needed
+Cài UniKey cho máy	Install UniKey for all users
+Chép vào Program Files, tự chạy khi đăng nhập	Copy to Program Files, start at sign-in
+Có lỗi	Error
+Lưu ý	Note
+Hoàn tất	Done
+Đồng ý	OK
+Tác vụ này đang chạy	This task is already running
+Xem tiến trình	View progress
+Đang chạy ngầm	Running in the background
+Đã chạy xong	Finished
+Xem kết quả	View result
+Đã dừng	Stopped
+Đã chạy xong, có cảnh báo (mã {0})	Finished with warnings (code {0})
+Đang chạy	Running
+Xong (mã {0})	Done (code {0})
+Dừng tác vụ: {0}?	Stop task: {0}?
+Tác vụ đang ghi dở có thể để lại thay đổi chưa hoàn chỉnh.	A task stopped halfway may leave incomplete changes.
+Vẫn chạy	Run anyway
+Bạn chưa nhập giá trị.	Please enter a value.
+Đã mở	Opened
+Đang mở	Opening
+File cấu hình	Configuration file
+Không mở được {0}: {1}	Could not open {0}: {1}
+{0} mục	{0} items
+Gỡ phần mềm	Uninstall software
+Tick chọn các phần mềm cần gỡ rồi bấm Gỡ đã chọn.	Tick the software to remove, then press Uninstall selected.
+Gỡ đã chọn	Uninstall selected
+Gỡ im lặng nếu trình gỡ hỗ trợ (MSI, Inno, NSIS)	Silent uninstall when supported (MSI, Inno, NSIS)
+Gỡ {0} phần mềm sau?	Uninstall these {0} programs?
+Xác nhận gỡ	Confirm uninstall
+Gỡ	Uninstall
+Gỡ {0} phần mềm	Uninstall {0} programs
+Sẽ cài {0} ứng dụng ({1} mặc định + {2} chọn thêm)	{0} apps will be installed ({1} default + {2} selected)
+Đã cài {0}/{1} ứng dụng	Installed {0}/{1} apps
+Không cài được: {0}	Failed: {0}
+Xem chi tiết	Details
+Cài đặt hoàn tất	Installation finished
+Cài {0} ứng dụng	Install {0} apps
+Kết nối máy Admin	Connect to Admin computer
+Nhập IP hoặc tên máy của Admin (bỏ trống để dùng cấu hình mặc định)	Enter the Admin computer's IP or name (leave empty to use the default configuration)
+Thiếu: {0}	Missing: {0}
+Thấp	Low
+Sạch	Clean
+Hãy chọn thư mục cần quét.	Please choose a folder to scan.
+Đã quét {0} file: {1} có macro, {2} nguy cơ cao, {3} trung bình	Scanned {0} files: {1} with macros, {2} high risk, {3} medium
+SC Macro Guard: quét xong	SC Macro Guard: scan finished
+Quét macro: {0}	Macro scan: {0}
+toàn bộ ổ đĩa	all drives
+thư mục tự chạy Office	Office startup folders
+Hãy chọn (bôi đen) các file trong danh sách. Giữ Ctrl/Shift để chọn nhiều.	Select files in the list first. Hold Ctrl/Shift to select several.
+Tạo bản sạch (không macro) thay cho file gốc. File gốc được chuyển vào thư mục cách ly, khôi phục lại được.	Creates a clean (macro-free) copy that replaces the original. The original is moved to quarantine and can be restored.
+Tạo bản sạch (không macro) trong thư mục _DaLamSach bên cạnh file gốc. File gốc giữ nguyên.	Creates a clean (macro-free) copy in a _DaLamSach folder next to the original. The original is kept.
+Chuyển file vào thư mục cách ly (đổi đuôi .quarantine, không mở được nữa). Khôi phục lại được.	Moves the file to quarantine (renamed to .quarantine so it cannot be opened). It can be restored.
+File định dạng mới (xlsm, docm, pptm...) được làm sạch trực tiếp không cần Office. File định dạng cũ (xls, doc, xlsb) cần Excel/Word và sẽ đóng Office đang mở. Macro hợp lệ cũng bị bỏ trong bản sạch.	Modern files (xlsm, docm, pptm...) are cleaned directly without Office. Legacy files (xls, doc, xlsb) need Excel/Word and open Office apps will be closed. Legitimate macros are also removed from the clean copy.
+{0} file đã chọn.	{0} files selected.
+Thực hiện	Proceed
+SC Macro Guard: đã xử lý	SC Macro Guard: done
+Thành công {0}, lỗi {1}	{0} succeeded, {1} failed
+Làm sạch macro: {0} file	Clean macros: {0} files
+Đang BẬT	ON
+Đang tắt	Off
+Không có file nào trong thư mục cách ly (do SC Macro Guard cách ly).	There are no files in quarantine (quarantined by SC Macro Guard).
+File sẽ được trả về đúng vị trí cũ (nếu đã có file cùng tên sẽ thêm hậu tố "khoi phuc"). Chỉ khôi phục khi chắc chắn file an toàn.	Files go back to their original location (a "khoi phuc" suffix is added if a file with the same name exists). Only restore files you know are safe.
+Khôi phục	Restore
+Khôi phục {0} file	Restore {0} files
+Hệ thống	System
+Tên máy	Computer name
+Người dùng	User
+Hệ điều hành	Operating system
+Phiên bản (build)	Version (build)
+Bản quyền Windows	Windows license
+Đã kích hoạt	Activated
+Chưa kích hoạt	Not activated
+Không rõ	Unknown
+Ngày cài Windows	Windows installed
+Khởi động lúc	Booted at
+Múi giờ	Time zone
+Phần cứng	Hardware
+Hãng / Model	Maker / Model
+Nhân / luồng	Cores / threads
+Card đồ họa	Graphics
+Đang sạc	Charging
+Dùng pin	On battery
+{0} / {1}  ·  còn trống {2}	{0} / {1}  ·  {2} free
+Phần mềm, bảo mật	Software and security
+Không thấy Office Click-to-Run	No Office Click-to-Run found
+Đang bảo vệ	Protected
+Tắt bảo vệ thời gian thực	Real-time protection off
+Tường lửa	Firewall
+Bật	On
+Tắt	Off
+Không có	None
+Bản cập nhật gần nhất	Latest update
+Tổng quan hệ thống	System overview
+(+{0} tác vụ khác)	(+{0} more)
+Đang chạy ngầm: {0}	Running in background: {0}
+Sẵn sàng. Tác vụ gần nhất: {0}	Ready. Last task: {0}
+Sẵn sàng. File kết quả lưu ở: {0}	Ready. Output files are saved to: {0}
+{0} tác vụ trong phiên này, {1} đang chạy. Log lưu tại {2}	{0} tasks this session, {1} running. Logs are kept in {2}
+Chưa có tác vụ nào. Chọn một công cụ ở thanh bên trái để bắt đầu.	No tasks yet. Pick a tool on the left to get started.
+Dừng	Stop
+Có thay đổi quan trọng	Makes important changes
+Xem kết quả ngay	Shows results right away
+Bộ nhớ RAM	Memory (RAM)
+Ổ hệ thống	System drive
+Thời gian chạy	Uptime
+Còn trống {0} / {1}	{0} free of {1}
+{0} ngày {1} giờ	{0} d {1} h
+Cập nhật lúc {0}. CPU/RAM cập nhật liên tục.	Updated at {0}. CPU/RAM update live.
+còn trống	free
+Ứng dụng	Application
+Dịch vụ	Service
+Đường dẫn	Path
+Tiến trình	Process
+Ứng dụng: từ khóa so với tên trong danh sách phần mềm đã cài và tên dịch vụ. VD: Sophos   hoặc   Kaspersky, ESET	Application: keywords matched against installed program names and service names. E.g.: Sophos   or   Kaspersky, ESET
+App Store: tên gói Microsoft Store. VD: MSTeams, Microsoft.CompanyPortal	Store app: Microsoft Store package name. E.g.: MSTeams, Microsoft.CompanyPortal
+Dịch vụ: tên hoặc tên hiển thị của dịch vụ Windows. VD: Zabbix Agent 2	Service: Windows service name or display name. E.g.: Zabbix Agent 2
+Website: địa chỉ phải truy cập được từ máy người dùng. VD: https://intranet.congty.vn	Website: the address must be reachable from the user's computer. E.g.: https://intranet.company.com
+Đường dẫn: file/thư mục phải tồn tại, dùng được biến môi trường. VD: %ProgramFiles%\Sophos	Path: the file/folder must exist; environment variables allowed. E.g.: %ProgramFiles%\Sophos
+Tiến trình: tên tiến trình phải đang chạy. VD: ZaloCall, Teams	Process: the process must be running. E.g.: ZaloCall, Teams
+Xóa	Remove
+Quên mật khẩu: xóa file admin.json trong ProgramData\SoftwareCenter (cần quyền Administrator) để trở về admin/admin.	Forgot the password: delete admin.json in ProgramData\SoftwareCenter (Administrator rights needed) to return to admin/admin.
+Tài khoản mặc định: admin / admin	Default account: admin / admin
+Tài khoản: {0}. Đổi mật khẩu lúc {1} bởi {2}.	Account: {0}. Password changed at {1} by {2}.
+Tài khoản: admin (mật khẩu mặc định).	Account: admin (default password).
+Chỉ xuất được khi mở bằng SoftwareCenter.exe.	Exporting only works when started from SoftwareCenter.exe.
+Quản trị	Admin
+Kết quả tìm kiếm	Search results
+Công cụ đi kèm	Bundled tools
+Không tìm thấy công cụ nào.	No tools found.
+Thông tin máy {0}, tự thu thập khi mở ứng dụng	Information for {0}, collected automatically at startup
+Cài phần mềm	Install software
+{0} ứng dụng qua Winget. Chọn rồi bấm Cài đặt, mọi thứ chạy ngầm và báo khi xong.	{0} apps via Winget. Pick and press Install; everything runs in the background and you are notified when done.
+Nhúng sẵn trong Software Center, chạy ngay không cần cài hay tải	Built into Software Center, runs instantly without install or download
+Quét, chấm điểm nguy cơ, làm sạch và cách ly macro Office. Tích hợp sẵn, không cần cài thêm.	Scan, risk-score, clean and quarantine Office macros. Built in, nothing else to install.
+Các tác vụ đã chạy ngầm trong phiên này và kết quả của chúng	Background tasks of this session and their results
+Cấu hình kiểm kê, nơi lưu cấu hình và tài khoản quản trị	Inventory configuration, configuration storage and the admin account
+Tổng quan	Overview
+Công cụ	Tools
+Đang thu thập lại...	Collecting again...
+Đã sao chép	Copied
+Thông tin máy đã được chép vào clipboard	Computer information copied to the clipboard
+Đã xuất báo cáo	Report exported
+Mở file	Open file
+Cài đặt chạy ngầm, không hiện cửa sổ. Bạn vẫn dùng ứng dụng bình thường, xong sẽ có thông báo.	Installation runs in the background with no windows. Keep using the app; you will be notified when it finishes.
+Cài đặt	Install
+Cập nhật TẤT CẢ phần mềm có bản mới qua Winget? Các ứng dụng đang mở có thể bị đóng trong lúc cập nhật.	Update ALL software that has a newer version via Winget? Open applications may be closed during the update.
+Cập nhật tất cả	Update all
+Quét toàn bộ ổ đĩa có thể mất từ vài phút đến hơn một giờ tùy số lượng file. Tác vụ chạy ngầm, bạn vẫn dùng máy bình thường.	Scanning all drives can take from a few minutes to over an hour depending on the number of files. It runs in the background; keep working as usual.
+Chưa có kết quả quét.	No scan results yet.
+Xuất báo cáo SC Macro Guard	Export SC Macro Guard report
+Bật Auto Guard: tạo tác vụ hệ thống chạy mỗi 5 phút để tự cách ly file macro nguy hiểm trong các thư mục tự chạy của Office. Tắt lại được bất cứ lúc nào.	Turn on Auto Guard: creates a system task that runs every 5 minutes to quarantine dangerous macro files in Office startup folders. You can turn it off at any time.
+Chọn ứng dụng bắt buộc	Choose required applications
+Danh sách ứng dụng đang cài trên máy này. Tick các ứng dụng mà mọi máy phải có; tên được rút gọn (bỏ số phiên bản) để khớp cả bản cũ/mới.	Applications installed on this computer. Tick the ones every computer must have; names are shortened (version numbers removed) so old and new versions both match.
+Thêm vào danh sách	Add to list
+Đã thêm {0} mục. Bấm Lưu cấu hình để áp dụng.	Added {0} items. Press Save configuration to apply.
+Sai tên đăng nhập hoặc mật khẩu.	Wrong user name or password.
+Mật khẩu hiện tại không đúng.	The current password is wrong.
+Mật khẩu mới tối thiểu 6 ký tự.	The new password needs at least 6 characters.
+Không dùng lại mật khẩu mặc định.	Do not reuse the default password.
+Hai mật khẩu mới không khớp.	The new passwords do not match.
+Đã đổi mật khẩu.	Password changed.
+Đã đổi mật khẩu quản trị	Admin password changed
+Lần đăng nhập sau dùng mật khẩu mới.	Use the new password next time you sign in.
+Kiểm tra thư mục kết quả	Test result folder
+Không tìm thấy IP của máy này.	No IP address found on this computer.
+Tạo thư mục chia sẻ {0} trên máy này để lưu cấu hình (mọi máy được đọc) và nhận kết quả kiểm kê (mọi máy được ghi vào thư mục KetQua)?	Create the share {0} on this computer to hold the configuration (readable by every computer) and collect inventory results (every computer can write to the KetQua folder)?
+Đã chia sẻ và lưu cấu hình tại {0}. Bấm "Xuất SoftwareCenter.exe" để phát cho các máy khác.	Shared and saved the configuration at {0}. Press "Export SoftwareCenter.exe" to distribute it to other computers.
+Đã chia sẻ cấu hình	Configuration shared
+Chia sẻ cấu hình từ máy này	Share configuration from this computer
+Hãy nhập thư mục lưu kết quả hoặc chia sẻ cấu hình từ máy này.	Enter a result folder or share the configuration from this computer.
+Đã lưu cấu hình ({0}): {1}	Configuration saved ({0}): {1}
+Đã lưu cấu hình kiểm kê	Inventory configuration saved
+{0} mục bắt buộc	{0} required items
+Gộp file kiểm kê	Merge inventory files
+Không truy cập được: {0}	Cannot access: {0}
+Hãy chọn IP và bấm "Chia sẻ từ máy này" (hoặc nhập Máy chủ cấu hình) trước.	Choose an IP and press "Share from this computer" (or enter a configuration server) first.
+Hãy chọn vị trí khác với file đang chạy.	Choose a location other than the running file.
+Đã xuất: {0}. Mang file này sang máy khác (hoặc chạy trực tiếp từ thư mục chia sẻ): mục Kiểm kê máy sẽ tự lấy cấu hình từ {1}.	Exported: {0}. Copy this file to other computers (or run it straight from the share): Computer inventory will fetch the configuration from {1} automatically.
+Đã xuất SoftwareCenter.exe	SoftwareCenter.exe exported
+Không xuất được file: {0}	Could not export the file: {0}
+Hãy nhập thư mục lưu kết quả trước.	Enter a result folder first.
+Đã xuất: {0}. Người dùng chỉ cần chạy (không cần quyền Admin), kết quả lưu về: {1}	Exported: {0}. Users just run it (no Admin rights needed); results are saved to: {1}
+Đã xuất file Kiểm kê	Inventory file exported
+Đang chạy {0} tác vụ:	{0} tasks are running:
+Đóng ứng dụng sẽ DỪNG các tác vụ này. Đóng?	Closing the app will STOP these tasks. Close?
+Dừng và đóng	Stop and close
+NAPS2 (scan tài liệu)	NAPS2 (document scanning)
+Cốc Cốc	Coc Coc
+Ditto (lịch sử clipboard)	Ditto (clipboard history)
+Packet Tracer (mở trang tải)	Packet Tracer (opens download page)
+Tìm '{0}' trong tất cả các mục	Searching '{0}' across all sections
+Xuất SoftwareCenter.exe	Export SoftwareCenter.exe
+Chạy lệnh/chương trình ngoài (Shell)	Runs external commands/programs (Shell)
+Tải file từ Internet	Downloads files from the Internet
+Gọi công cụ hệ thống (PowerShell, cmd, mshta...)	Calls system tools (PowerShell, cmd, mshta...)
+Ghi file nhị phân ra đĩa	Writes binary files to disk
+Gọi API Windows trực tiếp	Calls Windows APIs directly
+Tự sửa/chép mã VBA (lây lan)	Modifies/copies VBA code (spreads)
+Ghi vào thư mục tự chạy của Office (lây lan)	Writes to Office startup folders (spreads)
+Can thiệp cài đặt bảo mật macro	Tampers with macro security settings
+Tự chạy khi mở/đóng file	Runs automatically on open/close
+Thực thi mã gián tiếp	Executes code indirectly
+Che giấu mã (obfuscation)	Obfuscated code
+Xóa/chép/ghi file	Deletes/copies/writes files
+Đọc thông tin hệ thống	Reads system information
+Ẩn cảnh báo/thao tác	Hides alerts/activity
+Đối tượng OLE nhúng chứa file thực thi/script	Embedded OLE object with an executable/script
+Đối tượng OLE nhúng (Package)	Embedded OLE object (Package)
+Có điều khiển ActiveX	Contains ActiveX controls
+Trường DDE (chạy lệnh khi mở)	DDE field (runs commands when opened)
+Tải template từ Internet (template injection)	Loads a template from the Internet (template injection)
+Có macro VBA (không thấy hành vi nguy hiểm)	Has VBA macros (no dangerous behavior found)
+Đã cách ly	Quarantined
+Đã làm sạch (bản gốc đã cách ly)	Cleaned (original quarantined)
+Đã tạo bản sạch	Clean copy created
+Đã làm sạch	Cleaned
+Khe RAM	RAM slots
+Pin	Battery
+Office, Outlook	Office and Outlook
+Domain / Workgroup	Domain / Workgroup
+Serial / Service Tag	Serial / Service Tag
+IP public	Public IP
+Chọn đường dẫn gợi ý hoặc tự nhập	Pick a suggested path or type your own
+# ---- Trợ lý AI (v3.1) ----
+Trợ lý AI	AI Assistant
+Hỏi Trợ lý AI	Ask AI Assistant
+Không tìm thấy công cụ nào. Thử hỏi Trợ lý AI ở thẻ bên trên.	No tools found. Try asking the AI Assistant using the card above.
+Gõ yêu cầu bằng lời, trợ lý liệt kê công cụ phù hợp để bạn duyệt và chạy (Ctrl+K)	Describe what you need; the assistant lists matching tools for you to review and run (Ctrl+K)
+Cài {0}	Install {0}
+5. Trợ lý AI	5. AI Assistant
+API key	API key
+Model	Model
+Nhà cung cấp	Provider
+Địa chỉ API	API endpoint
+Lưu cấu hình AI	Save AI settings
+Kiểm tra kết nối	Test connection
+Gửi	Send
+Gửi (Enter). Xuống dòng: Shift+Enter	Send (Enter). New line: Shift+Enter
+Cuộc trò chuyện mới	New conversation
+Nhập yêu cầu, ví dụ: mạng chậm quá, kiểm tra giúp rồi cài Zalo	Type a request, e.g.: the network is slow, check it then install Zalo
+Trợ lý chỉ dùng công cụ có sẵn trong Software Center và luôn để bạn duyệt trước khi chạy. Việc có cảnh báo sẽ được hỏi lại.	The assistant only uses tools built into Software Center and always lets you review before running. Actions with warnings ask again.
+Mặc định trợ lý dùng bộ hiểu lệnh offline tích hợp (không cần Internet, không gửi dữ liệu ra ngoài). Kết nối AI online để hiểu câu phức tạp hơn và nhờ AI giải thích kết quả. API key được mã hóa (DPAPI) và chỉ Administrators đọc được. Cấu hình lưu riêng trên từng máy.	By default the assistant uses the built-in offline request parser (no Internet, no data leaves the machine). Connect an online AI to understand more complex requests and explain results. The API key is encrypted (DPAPI) and readable by Administrators only. Settings are stored per machine.
+Admin có thể bật AI online (Claude, OpenAI, Ollama...) ở mục Quản trị để hiểu các câu phức tạp hơn.	An admin can enable an online AI (Claude, OpenAI, Ollama...) in Admin to understand more complex requests.
+Bấm "Xem kết quả" ở từng mục để xem chi tiết.	Click "View result" on each item for details.
+Chuyển đến trang trong Software Center	Go to a page in Software Center
+Chạy lần lượt từ trên xuống, chạy ngầm và báo khi xong.	Runs one by one from the top, in the background, and notifies you when done.
+Chế độ: Offline (tích hợp, không gửi dữ liệu ra ngoài)	Mode: Offline (built-in, no data leaves the machine)
+Chế độ: {0}	Mode: {0}
+Chờ lượt	Queued
+Claude (Anthropic API)	Claude (Anthropic API)
+Claude cần API key.	Claude needs an API key.
+Cài Zalo, UltraViewer và Chrome	Install Zalo, UltraViewer and Chrome
+Các ứng dụng đang mở có thể bị đóng trong lúc cập nhật.	Open applications may be closed during the update.
+Có việc kèm cảnh báo ở trên. Bạn đã đọc kỹ và muốn chạy?	Some actions above have warnings. Have you read them and want to run?
+Danh sách phần mềm đã cài trên máy	Software installed on this computer
+Dùng được cho OpenAI và mọi API tương thích OpenAI (Gemini, OpenRouter, Azure AI Foundry...). Nhập địa chỉ gốc API (…/v1) và tên model.	Works with OpenAI and any OpenAI-compatible API (Gemini, OpenRouter, Azure AI Foundry...). Enter the API base URL (…/v1) and the model name.
+Gỡ phần mềm (chọn từ danh sách)	Uninstall software (pick from list)
+Hãy nhập "{0}" cho: {1}	Please enter "{0}" for: {1}
+Hãy nhập địa chỉ API và model.	Please enter the API endpoint and model.
+Hẹn giờ tắt máy sau 60 phút	Shut down the computer in 60 minutes
+Hết thời gian chờ phản hồi (120 giây).	Timed out waiting for a response (120 seconds).
+Không có "{0}" trong danh sách phần mềm của Software Center, bạn xem danh sách đầy đủ ở mục Cài phần mềm.	"{0}" is not in Software Center's software list; see the full list under Install software.
+Không cần Internet. Hiểu các yêu cầu thường gặp bằng từ khóa tiếng Việt/Anh và luôn để người dùng duyệt trước khi chạy.	No Internet needed. Understands common requests from Vietnamese/English keywords and always lets the user review before running.
+Không kết nối được AI online nên đã dùng bộ hiểu lệnh offline.	Could not reach the online AI, so the offline parser was used.
+Không kết nối được AI online: {0}	Could not reach the online AI: {0}
+Không kết nối được: {0}	Connection failed: {0}
+Kiểm tra bảo mật máy này	Check this computer's security
+Kết nối tốt ({0} ms). AI trả lời: {1}	Connected ({0} ms). AI replied: {1}
+Lấy API key tại console.anthropic.com. Model gợi ý: claude-haiku-5-5 (nhanh, rẻ) hoặc claude-sonnet-5-5.	Get an API key at console.anthropic.com. Suggested model: claude-haiku-5-5 (fast, low cost) or claude-sonnet-5-5.
+Lọc sẵn: {0}	Pre-filtered: {0}
+Lọc theo tên	Filter by name
+Lỗi	Error
+Máy chạy chậm, dọn dẹp giúp	The computer is slow, clean it up
+Máy chủ AI nội bộ: dữ liệu không ra khỏi mạng công ty. Ollama: http://IP-may-chu:11434/v1, LM Studio: http://IP:1234/v1. API key để trống.	Internal AI server: data stays inside the company network. Ollama: http://server-IP:11434/v1, LM Studio: http://IP:1234/v1. Leave the API key empty.
+Máy in không in được	The printer won't print
+Mình chưa tìm thấy công cụ phù hợp. Hãy mô tả cụ thể hơn (triệu chứng, phần mềm, thiết bị) hoặc thử các gợi ý bên dưới.	I couldn't find a matching tool. Please describe it more specifically (symptom, software, device) or try the suggestions below.
+Mình hiểu yêu cầu bằng lời và chọn công cụ có sẵn trong Software Center: sửa mạng, dọn dẹp, sửa máy in/âm thanh/camera, Office/Outlook, quét virus, sao lưu, cài/gỡ phần mềm, hẹn giờ tắt máy... Mình luôn liệt kê để bạn duyệt trước khi chạy.	I understand plain-language requests and pick tools built into Software Center: network fixes, cleanup, printer/audio/camera fixes, Office/Outlook, virus scans, backup, installing/uninstalling software, scheduled shutdown... I always list them for you to review before running.
+Mình đề xuất {0} việc cho yêu cầu này, xếp theo thứ tự nên chạy. Bỏ tick việc không cần, sửa giá trị nếu cần rồi bấm Thực hiện.	I suggest {0} action(s) for this request, in the order they should run. Untick what you don't need, adjust values if needed, then click Run.
+Mô tả việc bạn cần bằng lời. Mình sẽ liệt kê các công cụ phù hợp trong Software Center để bạn duyệt, rồi chạy giúp bạn.	Describe what you need in plain words. I'll list the matching Software Center tools for you to review, then run them for you.
+Mạng chậm quá, kiểm tra giúp mình	The network is really slow, please check it
+Mở mục: {0}	Open: {0}
+Nhờ AI đọc và giải thích kết quả	Ask AI to read and explain the results
+Offline (tích hợp sẵn, không cần Internet)	Offline (built-in, no Internet needed)
+Ollama / LM Studio (máy chủ AI nội bộ)	Ollama / LM Studio (internal AI server)
+OpenAI / API tương thích OpenAI	OpenAI / OpenAI-compatible API
+Sẽ chạy lần lượt {0} việc:	{0} action(s) will run one by one:
+Thiếu địa chỉ API, model hoặc API key.	Missing API endpoint, model or API key.
+Thực hiện {0} việc đã chọn	Run {0} selected action(s)
+Việc có dấu ⚠ sẽ thay đổi hệ thống, hãy đọc cảnh báo.	Actions marked ⚠ change the system, please read the warnings.
+Xin chào! Bạn cần mình giúp gì với máy tính này? Ví dụ: "mạng chậm", "máy in không in được", "cài Zalo và Chrome".	Hello! What can I help you with on this computer? For example: "slow network", "printer won't print", "install Zalo and Chrome".
+Xin chào, mình là Trợ lý AI	Hi, I'm the AI Assistant
+Xong rồi: {0}.	Done: {0}.
+{0} có cảnh báo	{0} with warnings
+{0} hoàn tất	{0} completed
+{0} không chạy	{0} not run
+{0} đã dừng	{0} stopped
+{0} đã mở	{0} opened
+Đang chạy ở tác vụ khác	Already running in another task
+Đang kiểm tra kết nối...	Testing connection...
+Đang suy nghĩ...	Thinking...
+Đã bỏ qua {0} đề xuất không có trong danh mục công cụ.	Ignored {0} suggestion(s) that are not in the tool catalog.
+Đã hủy	Cancelled
+Đã lưu API key (để trống ô API key nếu giữ nguyên).	API key saved (leave the API key box empty to keep it).
+Đã lưu cấu hình AI ({0}).	AI settings saved ({0}).
+Đã lưu cấu hình Trợ lý AI	AI Assistant settings saved
+Chỉ dùng công cụ có sẵn, luôn để bạn duyệt trước khi chạy.	Only uses built-in tools and always lets you review before running.
+Thu nhỏ (Esc)	Minimize (Esc)
+Mở rộng / thu hẹp	Expand / shrink
+Trợ lý AI (Ctrl+K)	AI Assistant (Ctrl+K)
